@@ -1,0 +1,12 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="400dp" android:height="210dp" android:viewportWidth="400" android:viewportHeight="210">
+    <path android:fillColor="#FFE0A5" android:fillType="evenOdd" android:pathData="M0 0H400V210H0Z"/>
+    <path android:fillColor="#FFF5CC" android:fillType="evenOdd" android:pathData="M249 64a37 37 0 1 0 74 0a37 37 0 1 0 -74 0"/>
+    <path android:fillColor="#FFFFFF" android:fillType="evenOdd" android:pathData="M22 48 Q29 39 40 40 Q52 18 70 40 Q87 37 96 48Z M308 107 Q317 94 330 96 Q348 71 363 96 Q373 95 384 107Z"/>
+    <path android:fillColor="#D78046" android:fillType="evenOdd" android:pathData="M0 99L50 71L124 117L211 93L260 112L340 80L400 110V210H0Z"/>
+    <path android:fillColor="#893F38" android:fillType="evenOdd" android:pathData="M73 144 V72 Q152 31 228 41 V68 Q290 62 335 85 V144 Z M85 144 v-23 a8 8 0 0 1 16 0 v23 Z M110 144 v-23 a8 8 0 0 1 16 0 v23 Z M135 144 v-23 a8 8 0 0 1 16 0 v23 Z M160 144 v-23 a8 8 0 0 1 16 0 v23 Z M185 144 v-23 a8 8 0 0 1 16 0 v23 Z M210 144 v-23 a8 8 0 0 1 16 0 v23 Z M235 144 v-23 a8 8 0 0 1 16 0 v23 Z M260 144 v-23 a8 8 0 0 1 16 0 v23 Z M285 144 v-23 a8 8 0 0 1 16 0 v23 Z M310 144 v-23 a8 8 0 0 1 16 0 v23 ZM85 103 v-15 a8 8 0 0 1 16 0 v15 Z M110 103 v-15 a8 8 0 0 1 16 0 v15 Z M135 103 v-15 a8 8 0 0 1 16 0 v15 Z M160 103 v-15 a8 8 0 0 1 16 0 v15 Z M185 103 v-15 a8 8 0 0 1 16 0 v15 Z M210 103 v-15 a8 8 0 0 1 16 0 v15 Z"/>
+
+    <path android:fillColor="#893F38" android:fillType="evenOdd" android:pathData="M0 116L39 132H73V142H330V127H364L400 111V158H0Z"/>
+    <path android:fillColor="#D78046" android:fillType="evenOdd" android:pathData="M0 158H400V210H0Z"/>
+    <path android:fillColor="#FFF5CC" android:fillType="evenOdd" android:pathData="M10 166H101V169H10Z M213 174H313V177H213Z M103 192H163V195H103Z M270 186H371V189H270Z"/>
+    <path android:fillColor="#893F38" android:fillType="evenOdd" android:pathData="M25 181H77L69 190H33Z M48 179V157L31 179Z M0 204Q82 187 168 210H0Z M284 210Q344 193 400 195V210Z"/>
+</vector>
